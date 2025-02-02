@@ -29,7 +29,7 @@ Linux is (at least Zorin OS is) very quick to come up with that report. Much qui
 # I don't want my savegames in my home directory. Can't I store them somewhere else?
 Certainly. You can simply change the global config of Scyndi's Creative Interpreter. Please note, it's a GLOBAL file and it affects ALL games written with Scyndi's Creative Interpreter, even when those games are written by somebody else (hey, who know who likes my interpreter).
 
-On Unix based systems such as Linux and Mac you simply need to take a look at the file "~/.Tricky__ApplicationSupport/ScyndiCreativeInterpreter/GlobalConfig.ini". On Windows ~ should be substituted by "C:\users\<your name>"
+On Unix based systems such as Linux and Mac you simply need to take a look at the file "~/.Tricky__ApplicationSupport/ScyndiCreativeInterpreter/GlobalConfig.ini". On Windows ~ should be substituted by "C:\users\\\<your name>"
 If the file doesn't exist, then just create it yourself.
 Add the next two lines at the end of this file:
 ~~~ini
