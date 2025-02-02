@@ -33,8 +33,8 @@ On Unix based systems such as Linux and Mac you simply need to take a look at th
 If the file doesn't exist, then just create it yourself.
 Add the next two lines at the end of this file:
 ~~~ini
-[DIRECTORY]
-GLOBSAVE=<directory where I want the savegames>
+[RUNTIME]
+HOME=<directory where I want the savegames (and other game specific configuration data)>
 ~~~
 
 Note about sandboxed versions of the game, such as FlatPak. It might be possible the game does not have permission to write to other directories but your home directory. FlatPak does allow to expand these permissions. Make sure the permissions are in order or the game may not write any data at all when saving or even crash.
