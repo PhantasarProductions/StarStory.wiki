@@ -151,3 +151,55 @@ His connection with The Power allows him to do supernatural things (compare it t
 Rolf lives on the planet of Nizozemska and is a hard worker. His master of the English language is pretty poor, making him rather quiet, but he knows what's expected of him and he will help those in need.
 He's the ultimate calmness next to his girl-friend Sue McLeod, who appears to be an overexcited blabbermouth.
 
+# Supporting Characters
+
+## John Lovejoy
+- Race: Human
+- Gender: Male
+- Age: 52
+- Occupation: M.E.T.E.O.R. officer (rank of admiral)
+John Lovejoy is Wendicka's father (by adoption) and one of the two admirals at the space station Excalibur. He is known as a "legend" as a M.E.T.E.O.R. officer. Not much is known about him aside from that he's a very religious man, though he has accepted that Wendicka does not share his religious views.
+
+## Doctor Sal'pr'drita
+- Race: Octopedian
+- Gender: None (Octopedians are neither male nor female).
+- Occupation: M.E.T.E.O.R. officer (medical staff)
+Doctor Sal'pr'drita is a kind and gentle doctor who has been responsible for Wendicka's health since she was an infant. A calm and patient doctor and most of all devoted to all the medical oaths known in the I.F.
+
+## Admiral Johnson
+- Race: Human
+- Gender: Female
+- Age: 78
+- Occupation: M.E.T.E.O.R. officer (rank of admiral)
+Admiral Johnson is one of the two admirals on the space station Excalibur and also the main person in charge of the place. She has a reputation of an "iron lady", as she can be very strict, yet she does show a softer side whenever the situation allows it and she also has a very strong sense of justice. Perhaps there's more to this woman that her uniform suggests.
+
+## Stork
+- Race: Yarkosh
+- Gender: Yarkosiasuba
+- Age: ?
+- Occupation: Nobody knows or wishes to know
+Stork is in the service of M.E.T.E.O.R. and many people (including Wendicka and Crystal) know him, or at least, who he is and that he appears to be doing fishy jobs for M.E.T.E.O.R.
+Nobody knows what kind of business he's in, but people say it can be a really good thing if you can consider him a "friend".
+
+## Master Yayorn
+- Race: Unknown
+- Gender: Male (?)
+- Age: Much older than humans can ever be, but his exact age is unknown
+- Occupation: Head of the Ji order
+Master Yayorn is the calm and wise leader of the Ji order.
+
+## Susan "Sue" McLeod
+- Race: Human
+- Gender: Female
+- Age: 25
+- Occupation: Assisting her father in his garden and his vegitable store
+Sue is the absolute extreme in overexcitement and also a first rate blabbermouth. It's hard to take her seriously due to her constant talking in an excited way and her selfless nature which does cause people to want to protect her from turning herself into a slave. But don't be fooled, there's more to Sue than you'd initially think. She's a strong hard worker and if she really made up her mind she can get very mad when people try to stop her. She's never angry for long, though.
+
+## Marlon McLeod
+- Race: Human
+- Gender: Male
+- Age: 53
+- Occupation: Owner of a vegitable garden and store
+Marlon is Sue's father and a man who does not easily show his emotions. Deep down he's a very troubled man with a burden nobody should carry.
+
+
