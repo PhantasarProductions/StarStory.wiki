@@ -53,3 +53,26 @@ The powerups are:
 
 # ARMS
 ![image](https://github.com/user-attachments/assets/37ef7b65-2f22-43e2-853f-08eed63508ed)
+
+The ARMS feature is unique for Crystal. ARMS can be found all over the game, so have a good search.
+Now ARMS can be used in the same way as abilities, but as you can see the ARMS overview differs from the regular ability screen.
+Once you obtain the Hawk, a guy you upgrades your ARMS can be found in the back of your ship and if you have enough money he will upgrade your ARMS. This can be done on the specific numbers you see on this screen.
+
+From left to right:
+- Ammo: The number of times you can use an ARM while you are performing a dungeon. When out of ammo the specific ARM can no longer be used. Please note that AMMO automatically reloads as soon as you enter a "safe haven", which is mostly The Hawk.
+- X Power: Extra power. The higher this number the more effective an ARM can become.
+- Accuracy: How big is  the chance your ARM hits its target? Please note, the "Evasion" stat of the target is ignored when it comes to using ARMS. Only this accuracy stat counts here.
+- Weight: Please note that this number is always either 0 or a negative number. The less weight, the less time needed to move from COM to ACT when using an ARM (see combat section). Well, that's the idea.
+
+# Switch
+![image](https://github.com/user-attachments/assets/edba0704-b589-4db0-8684-8ebf6c46fca6)
+With the "switch" feature you can set the order in which your characters are placed on the front and back row. As long as you've only got 3 (or less) characters this won't matter, but once you got 4 or more and you're only allowed 3 on the front row, this can be a good thing to consider.
+
+# Achievements
+![image](https://github.com/user-attachments/assets/2f6ab010-c245-4daf-b3d9-35073aabc18f)
+
+Just a list of the achievements you can get in the game. Bright ones have been awarded, dark ones have not been awarded. Please note that some unawarded achievements may be marked "????" in order to prevent spoilers. 
+
+The achievements get awarded automatically once their requirements have been met. 
+
+Please note that Star Story is linked to the Medals system to which other games of mine have also been attached. Getting achievements may unlock extra bonuses in both Star Story as in those other  games, and getting achievements in those other games may in turn also affect Star Story. The bonuses you can get in Star Story are four "Medal Dungeons" you can unlock by getting achievements in both Star Story as in other games. Have fun!
