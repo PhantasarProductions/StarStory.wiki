@@ -35,3 +35,21 @@ If you desperately need more space in your inventory you can click with that ite
 
 The numbers in the  contents part are the number of the same item stacked in one slot. Please note that this screenshot was taken in the easy mode. In the normal and hard mode you will have less slots at your disposal. In the easy mode you can stack up to 25 items per slot, in the casual mode this is up to 10 and in the hard mode you cannot stack any items at all, then it's  just 1 item per slot, no more, no  less.
 
+# Abilities
+![image](https://github.com/user-attachments/assets/4f32a4ab-2d1f-4c1b-99a2-b5745d6ab5f2)
+
+All characters (except for Crystal who has her ARMS in stead, more about that in the ARMS section, and Briggs who doesn't have this screen at all) have their own abilities, and also their own requirements to acquire new abilities. In the field menu you cannot use these abilities, just view them. In combat it only takes a simple click.
+
+When you hover your mouse pointer over an ability you may get a short description of what the ability does.
+
+You may notice the icons and the number which comes with each ability. The icons are powerups which may be awarded randomly the more you use certain abilities. The number denotes the number of AP required (and taken) to use a certain ability. Normally this number is ember. It's green when you have the AP down power up, and red when you don't have enough AP to use that ability.
+
+The powerups are:
+- AP Down: Number of AP consumed to use an ability is cut to half
+- Cancel: When you hit the enemy with this ability while going from ACT to COM its planned moved will be cancelled (see combat section)
+- Power Up: More damage (or healing) done with this ability
+- Speed Up: Less time to go from COM to ACT (see combat)
+- Instant: No time to go from COM to ACT. Ability will just be used immediately. (See combat)
+
+# ARMS
+![image](https://github.com/user-attachments/assets/37ef7b65-2f22-43e2-853f-08eed63508ed)
