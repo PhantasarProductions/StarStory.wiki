@@ -45,7 +45,7 @@ HOME=<directory where I want the savegames (and other game specific configuratio
 Note about sandboxed versions of the game, such as FlatPak. It might be possible the game does not have permission to write to other directories but your home directory. FlatPak does allow to expand these permissions. Make sure the permissions are in order or the game may not write any data at all when saving or even crash. (I don't have any working FlatPak builds at the moment of writing, so this section is subject to change).
 
 # Why do I get that Grim Reaper on my screen?
-If that happens you got an error. Very likely you triggered it due to a bug. Go to my issue tracker and tell me exactly what happened. Most notably what you were trying to do when it happened. I need to replace this error in order to find the problem and think about how to fix it.
+If that happens you got an error. Very likely you triggered it due to a bug. Go to my issue tracker and tell me exactly what happened. Most notably what you were trying to do when it happened. I need to replicate this error in order to find the problem and think about how to fix it.
 
 # Why don't my older savegames load?
 Because SCI is not compatible with Apollo. I did consider a conversion tool, but the technical specifications make this too complicated to do properly. My apologies for the inconvenience. 
